@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "TimeStretch 3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "identifier": "com.moshradix.timestretch3",
   "build": {
     "beforeDevCommand": "npm run dev",

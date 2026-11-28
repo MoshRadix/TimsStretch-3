@@ -1,6 +1,6 @@
 [package]
 name = "mosh-timestretch-3"
-version = "1.0.0"
+version = "1.0.1"
 description = "M0SH TimeStretch 3 — Desktop Audio Workstation, Time-Stretch & Pitch-Shift Player, Live WAV Recorder, and Bilingual English/Dhivehi (Thaana) Transcription Studio"
 authors = ["M0sh <https://github.com/MoshRadix>"]
 edition = "2021"
